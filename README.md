@@ -1,4 +1,4 @@
-# Manong Diver for Windows
+# Manong Diver for Windows (sounds: elevenlabs.io)
 
 Download, extract, play. Manong Diver is a free 3D ocean diving game: you start on a small boat, check your gear, jump in, and meet 178 real animals on the way down to 10,935 m.
 
